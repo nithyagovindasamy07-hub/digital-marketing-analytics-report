@@ -23,6 +23,9 @@ To understand website performance, identify areas that need improvement and sugg
 
 ## Project Report
 
-The complete report is available in the uploaded Word document.
+The complete analysis is provided in the Word document uploaded in this repository.
 
-**Note:** This project uses illustrative sample data for academic analysis.
+## Note
+
+This project uses illustrative sample data for academic analysis.
+
